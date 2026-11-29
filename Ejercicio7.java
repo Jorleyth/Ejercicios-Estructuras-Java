@@ -1,3 +1,6 @@
+/**
+ * @author Cameron Jorleyth Briones Jimenez
+ */
 import java.util.Scanner;
 
 public class Ejercicio7 {
